@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Panipat Refinery",
+        "operator": "IndianOil",
+        "location": "Haryana",
+        "capacity_mmtpa": 15.0,
+        "products": "Petrol, Diesel, LPG, Petrochemicals"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.97, 29.39]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mathura Refinery",
+        "operator": "IndianOil",
+        "location": "Uttar Pradesh",
+        "capacity_mmtpa": 8.0,
+        "products": "Petrol, Diesel, LPG, ATF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [77.70, 27.40]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gujarat Refinery",
+        "operator": "IndianOil",
+        "location": "Gujarat",
+        "capacity_mmtpa": 13.7,
+        "products": "Petrol, Diesel, LPG, Fuel Oils"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [73.13, 22.36]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kochi Refinery",
+        "operator": "BPCL",
+        "location": "Kerala",
+        "capacity_mmtpa": 15.5,
+        "products": "Petrol, Diesel, LPG, ATF, Propylene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.36, 9.96]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jamnagar Refinery (Reliance)",
+        "operator": "Reliance",
+        "location": "Gujarat",
+        "capacity_mmtpa": 33.0,
+        "products": "Petrol, Diesel, LPG, Propylene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [69.83, 22.35]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "GAIL (India) Limited",
+    "code": "GAIL",
+    "website": "https://gailonline.com",
+    "description": "GAIL is India's leading natural gas company, handling processing, transmission, and marketing across the country."
+  },
+  {
+    "name": "Indian Oil Corporation Limited",
+    "code": "IndianOil",
+    "website": "https://iocl.com",
+    "description": "IndianOil is the largest national oil company in India, covering the entire hydrocarbon value chain."
+  },
+  {
+    "name": "Bharat Petroleum Corporation Limited",
+    "code": "BPCL",
+    "website": "https://bharatpetroleum.in",
+    "description": "BPCL is a major public sector oil and gas corporation with key refineries in Mumbai and Kochi."
+  },
+  {
+    "name": "Hindustan Petroleum Corporation Limited",
+    "code": "HPCL",
+    "website": "https://hindustanpetroleum.com",
+    "description": "HPCL is a leading refining and marketing PSU with cross-country product networks."
+  },
+  {
+    "name": "Reliance Industries Limited",
+    "code": "Reliance",
+    "website": "https://www.ril.com",
+    "description": "Reliance operates the world's largest refining complex at Jamnagar, Gujarat."
+  },
+  {
+    "name": "Nayara Energy",
+    "code": "Nayara",
+    "website": "https://www.nayaraenergy.com",
+    "description": "Nayara Energy operates the second-largest private refinery in India at Vadinar, Gujarat."
+  },
+  {
+    "name": "Oil and Natural Gas Corporation",
+    "code": "ONGC",
+    "website": "https://ongcindia.com",
+    "description": "ONGC is India's largest crude oil and natural gas explorer and producer."
+  },
+  {
+    "name": "Chennai Petroleum Corporation Limited",
+    "code": "CPCL",
+    "website": "https://www.cpcl.co.in",
+    "description": "CPCL is a group company of IOCL, operating refineries in Chennai."
+  },
+  {
+    "name": "Mangalore Refinery and Petrochemicals Limited",
+    "code": "MRPL",
+    "website": "https://www.mrpl.co.in",
+    "description": "MRPL is a subsidiary of ONGC, operating a state-of-the-art refinery at Mangalore."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "india-oil-and-gas-gis-portal",
+  "version": "1.0.0",
+  "description": "Educational and Research GIS Portal visualizing India's publicly available oil & gas infrastructure.",
+  "scripts": {
+    "setup": "npm install --prefix frontend && pip install -r backend/requirements.txt",
+    "frontend": "npm run dev --prefix frontend",
+    "backend": "python -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000",
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

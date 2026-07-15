@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HVJ (Hazira–Vijaipur–Jagdishpur)",
+        "operator": "GAIL",
+        "product": "Natural Gas",
+        "length_km": 4200,
+        "diameter": "36 inches",
+        "status": "Operational",
+        "states": "Gujarat, MP, UP, Delhi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[72.64, 21.16], [73.18, 22.30], [77.25, 24.43], [81.63, 26.46], [77.20, 28.61]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jagdishpur–Haldia–Bokaro–Dhamra (Urja Ganga)",
+        "operator": "GAIL",
+        "product": "Natural Gas",
+        "length_km": 3313,
+        "diameter": "30 inches",
+        "status": "Operational",
+        "states": "UP, Bihar, Jharkhand, Odisha, WB"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.63, 26.46], [84.90, 25.60], [86.15, 23.79], [86.97, 20.78], [88.08, 22.06]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salaya–Mathura Pipeline (SMPL)",
+        "operator": "IndianOil",
+        "product": "Crude Oil",
+        "length_km": 2663,
+        "diameter": "28 inches",
+        "status": "Operational",
+        "states": "Gujarat, Rajasthan, Haryana, UP"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[69.72, 22.36], [72.57, 23.02], [75.78, 26.91], [77.70, 27.40], [76.97, 29.39]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paradip–Haldia–Barauni Pipeline (PHBPL)",
+        "operator": "IndianOil",
+        "product": "Crude Oil",
+        "length_km": 1465,
+        "diameter": "30 inches",
+        "status": "Operational",
+        "states": "Odisha, WB, Bihar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[86.67, 20.17], [88.08, 22.06], [86.03, 25.42]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paradip–Hyderabad Pipeline (PHPL)",
+        "operator": "IndianOil",
+        "product": "Petroleum Products",
+        "length_km": 1219,
+        "diameter": "16 inches",
+        "status": "Operational",
+        "states": "Odisha, Andhra Pradesh, Telangana"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[86.67, 20.17], [83.29, 17.68], [80.43, 16.50], [78.48, 17.38]]
+      }
+    }
+  ]
+}
